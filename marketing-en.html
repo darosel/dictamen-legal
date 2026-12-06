@@ -24,7 +24,9 @@ a { color:inherit; }
 .wordmark { display:flex; gap:14px; font-size:46px; font-weight:700; margin-bottom:16px; }
 .tag { font-size:26px; font-weight:700; margin:0 0 12px; }
 .intro { font-size:17px; line-height:1.6; color:var(--muted); margin:0 0 28px; max-width:460px; }
-.badge img { height:50px; display:block; }
+.badge { display:inline-block; line-height:0; border-radius:10px; }
+.badge img { height:50px; width:auto; display:block; }
+.badge:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
 .trialnote { margin-top:12px; font-size:13px; color:var(--dim); }
 .phone { justify-self:center; width:300px; aspect-ratio:886/1920; border-radius:46px; padding:10px; background:#0b0908;
   border:1px solid rgba(255,255,255,.12); box-shadow:0 30px 80px rgba(0,0,0,.6), 0 0 60px rgba(255,138,61,.10); }
@@ -78,7 +80,7 @@ a { color:inherit; }
       <div class="wordmark"><span style="color:rgb(255,176,102)">D</span><span style="color:rgb(247,156,90)">I</span><span style="color:rgb(239,136,78)">C</span><span style="color:rgb(231,116,66)">T</span><span style="color:rgb(223,96,54)">A</span><span style="color:rgb(215,76,42)">M</span><span style="color:rgb(207,56,30)">E</span><span style="color:rgb(199,36,18)">N</span></div>
       <p class="tag">Dictate. Write. Done.</p>
       <p class="intro">Voice memos and speech-to-text in 13 languages. Just talk, and Dictamen writes – with periods and commas in the right place.</p>
-      <a class="badge" href="https://apps.apple.com/app/id6821569375"><img src="assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
+      <a class="badge" href="https://apps.apple.com/app/id6821569375" aria-label="Download Dictamen on the App Store"><img src="assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50" /></a>
     </div>
     <div class="phone"><video src="https://darosel.github.io/darosel-apps/videos/dictamen.mp4" poster="assets/screens/en-01.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Dictamen preview video"></video></div>
   </header>
@@ -127,7 +129,7 @@ a { color:inherit; }
   <div class="end">
     <div class="promise"><div class="big">No ads. <span>No subscriptions.</span></div><div class="small">Never an ad interrupting you mid-thought, and never a monthly fee. Try it free for 7 days, pay once if you want to keep it.</div></div>
     <div class="pricing"><div class="trial">7-DAY FREE TRIAL</div><div class="price">69 SEK <span>one-time purchase</span></div><div class="note">All features included, the whole trial. No subscription – pay once, use forever. Local price shown in the App Store.</div><div class="unlock">Don't want to wait? Unlock right away via the <span style="white-space:nowrap">gear <svg class="gear" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F2EDE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></span> in the app.</div></div>
-    <a class="badge" href="https://apps.apple.com/app/id6821569375"><img src="assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a><br />
+    <a class="badge" href="https://apps.apple.com/app/id6821569375" aria-label="Download Dictamen on the App Store"><img src="assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50" /></a><br />
     <a class="more" href="https://darosel.github.io/darosel-apps/">More apps from Darosel.Apps ›</a>
     <div class="footer">© 2026 Dictamen · <a href="privacy-en.html">Privacy Policy</a> · <a href="support-en.html">Support</a> · <a href="https://darosel.github.io/darosel-apps/">Darosel.Apps</a></div>
   </div>
