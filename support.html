@@ -28,15 +28,21 @@
   }
   .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
   .wordmark { display: flex; justify-content: center; gap: 14px; font-size: 30px; font-weight: 700; margin-bottom: 8px; }
-  .subtitle { color: #8A8378; font-size: 15px; margin-bottom: 8px; text-align: center; }
-  .lang { text-align: center; font-size: 13px; margin-bottom: 40px; }
+  .subtitle { color: #8A8378; font-size: 15px; margin-bottom: 40px; text-align: center; }
   h1 { font-size: 20px; color: #FF8A3D; margin: 36px 0 10px; }
   h1:first-of-type { margin-top: 0; }
   p, li { font-size: 15px; color: #D8D2C8; }
   ul { padding-left: 20px; }
   a { color: var(--accent); }
-  .lang button { background: none; border: 0; padding: 4px 8px; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
-  .lang button[aria-pressed="true"] { color: #F2EDE6; text-decoration: none; }
+  /* Topplist och språkknapp: samma på alla appars sidor */
+  .topbar { position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:rgba(10,9,8,.72); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,.06); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:normal; }
+  .topbar .home { text-decoration:none; color:#D8D2C8; }
+  .topbar .home:hover { color:var(--accent); }
+  .lang { display:inline-flex; border:1px solid rgba(255,138,61,.45); border-radius:999px; overflow:hidden; }
+  .lang button { background:none; border:0; padding:5px 12px; font:inherit; font-weight:700; font-size:13px; letter-spacing:.04em; color:#D8D2C8; cursor:pointer; }
+  .lang button[aria-pressed="true"] { background:rgba(255,138,61,.18); color:var(--accent); }
+  .lang button:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+  @media (max-width:400px) { .topbar { padding:12px 14px; } .lang button { padding:5px 8px; } }
   [hidden] { display: none !important; }
   .faq-item {
     margin-bottom: 18px; padding: 16px 18px; border-radius: 12px;
@@ -50,12 +56,12 @@
 </style>
 </head>
 <body>
+<div class="topbar"><a class="home" data-hub href="https://daroselapps.com/">‹ Darosel.Apps</a><span class="lang" role="group" aria-label="Language" data-aria-sv="Språk" data-aria-fi="Kieli" data-aria-nb="Språk" data-aria-da="Sprog" data-aria-en="Language"><button type="button" data-lang="sv" lang="sv" aria-label="Svenska">SV</button><button type="button" data-lang="fi" lang="fi" aria-label="Suomi">FI</button><button type="button" data-lang="nb" lang="nb" aria-label="Norsk">NO</button><button type="button" data-lang="da" lang="da" aria-label="Dansk">DA</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button></span></div>
 <div class="wrap">
   <div class="wordmark">
     <span style="color:rgb(255,176,102)">D</span><span style="color:rgb(247,156,90)">I</span><span style="color:rgb(239,136,78)">C</span><span style="color:rgb(231,116,66)">T</span><span style="color:rgb(223,96,54)">A</span><span style="color:rgb(215,76,42)">M</span><span style="color:rgb(207,56,30)">E</span><span style="color:rgb(199,36,18)">N</span>
   </div>
   <div class="subtitle"><span lang="sv" data-l="sv" hidden>Support &amp; vanliga frågor</span><span lang="fi" data-l="fi" hidden>Tuki ja usein kysytyt kysymykset</span><span lang="nb" data-l="nb" hidden>Support og vanlige spørsmål</span><span lang="da" data-l="da" hidden>Support og ofte stillede spørgsmål</span><span lang="en" data-l="en">Support &amp; frequently asked questions</span></div>
-  <nav class="lang" aria-label="Language" data-aria-sv="Språk" data-aria-fi="Kieli" data-aria-nb="Språk" data-aria-da="Sprog" data-aria-en="Language"><button type="button" data-lang="sv" lang="sv" aria-label="Svenska">Svenska</button><button type="button" data-lang="fi" lang="fi" aria-label="Suomi">Suomi</button><button type="button" data-lang="nb" lang="nb" aria-label="Norsk">Norsk</button><button type="button" data-lang="da" lang="da" aria-label="Dansk">Dansk</button><button type="button" data-lang="en" lang="en" aria-label="English">English</button></nav>
   <div lang="sv" data-l="sv" hidden>
   <h1>Vanliga frågor</h1>
 
@@ -96,7 +102,7 @@
 
   <div class="contact">
     <strong>Behöver du mer hjälp?</strong><br />
-    Dictamen utvecklas av Daniel (Darosel.Apps). Kontakta oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> så återkommer vi så snart vi kan.
+    Dictamen utvecklas av Darosel.Apps. Kontakta oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> så återkommer vi så snart vi kan.
   </div>
   </div>
   <div lang="fi" data-l="fi" hidden>
@@ -139,7 +145,7 @@
 
   <div class="contact">
     <strong>Tarvitsetko lisää apua?</strong><br />
-    Dictamenin on kehittänyt Daniel (Darosel.Apps). Kirjoita osoitteeseen <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, niin vastaamme mahdollisimman pian.
+    Dictamenin on kehittänyt Darosel.Apps. Kirjoita osoitteeseen <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, niin vastaamme mahdollisimman pian.
   </div>
   </div>
   <div lang="nb" data-l="nb" hidden>
@@ -182,7 +188,7 @@
 
   <div class="contact">
     <strong>Trenger du mer hjelp?</strong><br />
-    Dictamen er utviklet av Daniel (Darosel.Apps). Kontakt oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så svarer vi så snart vi kan.
+    Dictamen er utviklet av Darosel.Apps. Kontakt oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så svarer vi så snart vi kan.
   </div>
   </div>
   <div lang="da" data-l="da" hidden>
@@ -225,7 +231,7 @@
 
   <div class="contact">
     <strong>Har du brug for mere hjælp?</strong><br />
-    Dictamen er udviklet af Daniel (Darosel.Apps). Kontakt os på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så vender vi tilbage, så snart vi kan.
+    Dictamen er udviklet af Darosel.Apps. Kontakt os på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så vender vi tilbage, så snart vi kan.
   </div>
   </div>
   <div lang="en" data-l="en">
@@ -268,7 +274,7 @@
 
   <div class="contact">
     <strong>Need more help?</strong><br />
-    Dictamen is developed by Daniel (Darosel.Apps). Contact us at <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> and we'll get back to you as soon as we can.
+    Dictamen is developed by Darosel.Apps. Contact us at <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> and we'll get back to you as soon as we can.
   </div>
   </div>
 </div>
