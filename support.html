@@ -1,8 +1,19 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <title>Dictamen — Support</title>
+<meta name="description" content="Dictamen support and frequently asked questions.">
+<meta name="x-title-sv" content="Dictamen — Support">
+<meta name="x-title-fi" content="Dictamen — Tuki">
+<meta name="x-title-nb" content="Dictamen — Support">
+<meta name="x-title-da" content="Dictamen — Support">
+<meta name="x-title-en" content="Dictamen — Support">
+<meta name="x-desc-sv" content="Support och vanliga frågor om Dictamen.">
+<meta name="x-desc-fi" content="Dictamenin tuki ja usein kysytyt kysymykset.">
+<meta name="x-desc-nb" content="Support og vanlige spørsmål om Dictamen.">
+<meta name="x-desc-da" content="Support og ofte stillede spørgsmål om Dictamen.">
+<meta name="x-desc-en" content="Dictamen support and frequently asked questions.">
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
   :root { --accent: #FF8A3D; }
@@ -24,6 +35,9 @@
   p, li { font-size: 15px; color: #D8D2C8; }
   ul { padding-left: 20px; }
   a { color: var(--accent); }
+  .lang button { background: none; border: 0; padding: 4px 8px; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
+  .lang button[aria-pressed="true"] { color: #F2EDE6; text-decoration: none; }
+  [hidden] { display: none !important; }
   .faq-item {
     margin-bottom: 18px; padding: 16px 18px; border-radius: 12px;
     background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
@@ -40,9 +54,9 @@
   <div class="wordmark">
     <span style="color:rgb(255,176,102)">D</span><span style="color:rgb(247,156,90)">I</span><span style="color:rgb(239,136,78)">C</span><span style="color:rgb(231,116,66)">T</span><span style="color:rgb(223,96,54)">A</span><span style="color:rgb(215,76,42)">M</span><span style="color:rgb(207,56,30)">E</span><span style="color:rgb(199,36,18)">N</span>
   </div>
-  <div class="subtitle">Support &amp; vanliga frågor</div>
-  <div class="lang"><a href="support-en.html">English</a></div>
-
+  <div class="subtitle"><span lang="sv" data-l="sv" hidden>Support &amp; vanliga frågor</span><span lang="fi" data-l="fi" hidden>Tuki ja usein kysytyt kysymykset</span><span lang="nb" data-l="nb" hidden>Support og vanlige spørsmål</span><span lang="da" data-l="da" hidden>Support og ofte stillede spørgsmål</span><span lang="en" data-l="en">Support &amp; frequently asked questions</span></div>
+  <nav class="lang" aria-label="Language" data-aria-sv="Språk" data-aria-fi="Kieli" data-aria-nb="Språk" data-aria-da="Sprog" data-aria-en="Language"><button type="button" data-lang="sv" lang="sv" aria-label="Svenska">Svenska</button><button type="button" data-lang="fi" lang="fi" aria-label="Suomi">Suomi</button><button type="button" data-lang="nb" lang="nb" aria-label="Norsk">Norsk</button><button type="button" data-lang="da" lang="da" aria-label="Dansk">Dansk</button><button type="button" data-lang="en" lang="en" aria-label="English">English</button></nav>
+  <div lang="sv" data-l="sv" hidden>
   <h1>Vanliga frågor</h1>
 
   <div class="faq-item">
@@ -84,6 +98,180 @@
     <strong>Behöver du mer hjälp?</strong><br />
     Dictamen utvecklas av Daniel (Darosel.Apps). Kontakta oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> så återkommer vi så snart vi kan.
   </div>
+  </div>
+  <div lang="fi" data-l="fi" hidden>
+  <h1>Usein kysytyt kysymykset</h1>
+
+  <div class="faq-item">
+    <div class="q">Puheen muuntaminen tekstiksi ei toimi, mitä teen?</div>
+    <div>Tarkista, että sovelluksella on lupa käyttää mikrofonia ja puheentunnistusta iPhonen kohdassa Asetukset → Tietosuoja. Varmista myös, että sinulla on internetyhteys, sillä osa puheentunnistuksesta vaatii sen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Minne tallenteeni tallennetaan?</div>
+    <div>Kaikki tallenteet tallennetaan paikallisesti laitteellesi, ei mihinkään meidän hallitsemaamme pilveen. Tilan säästämiseksi iPhonessasi ääni poistetaan 7 päivän kuluttua tallenteista, joilla ei ole värillistä kirjanmerkkiä (Teksti-tilassa teksti säilyy) — merkitse tallenne värillä, niin se säilyy pysyvästi.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Voinko palauttaa aiemman oston?</div>
+    <div>Kyllä. Avaa sovelluksen asetusvalikko (rataskuvake) ja napauta ”Palauta osto”.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Mitä kieliä puheentunnistus tukee?</div>
+    <div>Dictamen tukee sanelua 13 kielellä: suomi, ruotsi, norja, tanska, englanti, saksa, ranska, espanja, italia, portugali, hollanti, puola ja japani. Valitse kieli päänäytön maapallokuvakkeesta.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Miten jatkan tallentamista, kun poistun sovelluksesta?</div>
+    <div>Napauta Ääni-tilassa puhelinpainiketta (Tausta) tallennuksen aikana, niin että siinä lukee ”Tausta päällä”. Se on oletuksena pois päältä ja nollautuu jokaisen tallennuksen jälkeen. Puhelut ja herätykset keskeyttävät tallennuksen, ja voit napauttaa Jatka, kun olet valmis. Teksti-tila keskeytyy, kun poistut sovelluksesta.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Tallennus ei käynnisty autossani.</div>
+    <div>Joissakin autoissa Bluetooth-handsfree ottaa mikrofonin haltuunsa, ja auto voi yrittää soittaa puhelun. Poista Bluetooth käytöstä iPhonessa tai katkaise yhteys autoon ja yritä uudelleen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Löysin virheen tai minulla on ehdotus, mihin otan yhteyttä?</div>
+    <div>Lähetä meille sähköpostia, yhteystiedot ovat alla — luemme kaiken palautteen.</div>
+  </div>
+
+  <div class="contact">
+    <strong>Tarvitsetko lisää apua?</strong><br />
+    Dictamenin on kehittänyt Daniel (Darosel.Apps). Kirjoita osoitteeseen <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, niin vastaamme mahdollisimman pian.
+  </div>
+  </div>
+  <div lang="nb" data-l="nb" hidden>
+  <h1>Vanlige spørsmål</h1>
+
+  <div class="faq-item">
+    <div class="q">Tale til tekst fungerer ikke, hva gjør jeg?</div>
+    <div>Sjekk at appen har tilgang til mikrofon og talegjenkjenning under Innstillinger → Personvern på iPhonen din. Sørg også for at du har internettforbindelse, siden noe av talegjenkjenningen krever det.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvor lagres opptakene mine?</div>
+    <div>Alle opptak lagres lokalt på enheten din, ikke i noen sky vi kontrollerer. For å spare plass på iPhonen din slettes lyden i opptak uten fargebokmerke etter 7 dager (i Tekst-modus blir teksten værende) — merk et opptak med en farge for å beholde det.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Kan jeg gjenopprette et tidligere kjøp?</div>
+    <div>Ja. Åpne innstillingsmenyen (tannhjulet) i appen og trykk på «Gjenopprett kjøp».</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvilke språk støtter talegjenkjenningen?</div>
+    <div>Dictamen støtter diktering på 13 språk: norsk, svensk, dansk, finsk, engelsk, tysk, fransk, spansk, italiensk, portugisisk, nederlandsk, polsk og japansk. Velg språk med globusikonet på hovedskjermen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvordan fortsetter jeg å ta opp når jeg forlater appen?</div>
+    <div>I Tale-modus trykker du på telefonknappen (Bakgrunn) mens du tar opp, slik at den viser «Bakgrunn på». Den er av som standard og nullstilles for hvert opptak. Samtaler og alarmer setter opptaket på pause, og du trykker på Fortsett når du er klar. Tekst-modus settes på pause når du forlater appen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Opptaket starter ikke i bilen min.</div>
+    <div>I noen biler tar Bluetooth-handsfree over mikrofonen, og bilen kan prøve å ringe. Slå av Bluetooth på iPhonen din, eller koble den fra bilen, og prøv igjen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Jeg har funnet en feil eller har et forslag, hvor henvender jeg meg?</div>
+    <div>Send oss gjerne en e-post, se kontaktopplysningene nedenfor — vi leser alle tilbakemeldinger.</div>
+  </div>
+
+  <div class="contact">
+    <strong>Trenger du mer hjelp?</strong><br />
+    Dictamen er utviklet av Daniel (Darosel.Apps). Kontakt oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så svarer vi så snart vi kan.
+  </div>
+  </div>
+  <div lang="da" data-l="da" hidden>
+  <h1>Ofte stillede spørgsmål</h1>
+
+  <div class="faq-item">
+    <div class="q">Tale til tekst virker ikke, hvad gør jeg?</div>
+    <div>Tjek, at appen har fået adgang til mikrofon og talegenkendelse under Indstillinger → Anonymitet på din iPhone. Sørg også for, at du har internetforbindelse, da noget af talegenkendelsen kræver det.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvor gemmes mine optagelser?</div>
+    <div>Alle optagelser gemmes lokalt på din enhed, ikke i en sky, vi kontrollerer. For at spare plads på din iPhone slettes lyden i optagelser uden farvebogmærke efter 7 dage (i Tekst-tilstand bevares teksten) — mærk en optagelse med en farve for at beholde den.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Kan jeg gendanne et tidligere køb?</div>
+    <div>Ja. Åbn indstillingsmenuen (tandhjulet) i appen, og tryk på »Gendan køb«.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvilke sprog understøtter talegenkendelsen?</div>
+    <div>Dictamen understøtter diktering på 13 sprog: dansk, svensk, norsk, finsk, engelsk, tysk, fransk, spansk, italiensk, portugisisk, hollandsk, polsk og japansk. Vælg sprog med globusikonet på hovedskærmen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Hvordan fortsætter jeg med at optage, når jeg forlader appen?</div>
+    <div>I Stemme-tilstand trykker du på telefonknappen (Baggrund), mens du optager, så den viser »Baggrund til«. Den er slået fra som standard og nulstilles for hver optagelse. Opkald og alarmer sætter optagelsen på pause, og du trykker på Genoptag, når du er klar. Tekst-tilstand sættes på pause, når du forlader appen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Optagelsen starter ikke i min bil.</div>
+    <div>I nogle biler overtager Bluetooth-håndfri mikrofonen, og bilen kan forsøge at ringe op. Slå Bluetooth fra på din iPhone, eller afbryd forbindelsen til bilen, og prøv igen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Jeg har fundet en fejl eller har et forslag, hvor henvender jeg mig?</div>
+    <div>Send os gerne en e-mail, se kontaktoplysningerne nedenfor — vi læser al feedback.</div>
+  </div>
+
+  <div class="contact">
+    <strong>Har du brug for mere hjælp?</strong><br />
+    Dictamen er udviklet af Daniel (Darosel.Apps). Kontakt os på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>, så vender vi tilbage, så snart vi kan.
+  </div>
+  </div>
+  <div lang="en" data-l="en">
+  <h1>Frequently asked questions</h1>
+
+  <div class="faq-item">
+    <div class="q">Speech-to-text isn't working, what should I do?</div>
+    <div>Check that the app has been granted microphone and speech recognition permission under Settings → Privacy on your iPhone. Also make sure you have an internet connection, since some speech recognition requires it.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Where are my recordings stored?</div>
+    <div>All recordings are stored locally on your device, not in any cloud we control. To save space on your iPhone, the audio of recordings without a color bookmark is deleted after 7 days (in Text mode, the text stays) — bookmark a recording with a color to keep it permanently.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Can I restore a previous purchase?</div>
+    <div>Yes. Open the settings menu (the gear icon) in the app and tap "Restore Purchase".</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Which languages does speech recognition support?</div>
+    <div>Dictamen supports dictation in 13 languages: English, Swedish, Finnish, Norwegian, Danish, German, French, Spanish, Italian, Portuguese, Dutch, Polish and Japanese. Choose a language with the globe icon on the main screen.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">How do I keep recording when I leave the app?</div>
+    <div>In Voice mode, tap the phone button (Background) while recording, so that it shows "Background on". It is off by default and resets for every recording. Phone calls and alarms pause the recording, and you tap Resume when you are ready. Text mode pauses when you leave the app.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">Recording will not start in my car.</div>
+    <div>In some cars the Bluetooth hands-free takes over the microphone, and the car may try to make a call. Turn Bluetooth off on your iPhone, or disconnect it from the car, and try again.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="q">I found a bug or have a suggestion, where do I go?</div>
+    <div>Please email us, see the contact details below — we read all feedback.</div>
+  </div>
+
+  <div class="contact">
+    <strong>Need more help?</strong><br />
+    Dictamen is developed by Daniel (Darosel.Apps). Contact us at <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a> and we'll get back to you as soon as we can.
+  </div>
+  </div>
 </div>
+<script src="assets/lang.js"></script>
 </body>
 </html>

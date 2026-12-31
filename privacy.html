@@ -1,8 +1,19 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>Dictamen — Integritetspolicy</title>
+<title>Dictamen — Privacy Policy</title>
+<meta name="description" content="Dictamen privacy policy: recordings and texts are stored on your iPhone.">
+<meta name="x-title-sv" content="Dictamen — Integritetspolicy">
+<meta name="x-title-fi" content="Dictamen — Tietosuojakäytäntö">
+<meta name="x-title-nb" content="Dictamen — Personvernerklæring">
+<meta name="x-title-da" content="Dictamen — Privatlivspolitik">
+<meta name="x-title-en" content="Dictamen — Privacy Policy">
+<meta name="x-desc-sv" content="Dictamens integritetspolicy: inspelningar och texter sparas på din iPhone.">
+<meta name="x-desc-fi" content="Dictamenin tietosuojakäytäntö: tallenteet ja tekstit säilyvät iPhonessasi.">
+<meta name="x-desc-nb" content="Dictamens personvernerklæring: opptak og tekster lagres på iPhonen din.">
+<meta name="x-desc-da" content="Dictamens privatlivspolitik: optagelser og tekster gemmes på din iPhone.">
+<meta name="x-desc-en" content="Dictamen privacy policy: recordings and texts are stored on your iPhone.">
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
   :root { --accent: #FF8A3D; }
@@ -24,6 +35,9 @@
   p, li { font-size: 15px; color: #D8D2C8; }
   ul { padding-left: 20px; }
   a { color: var(--accent); }
+  .lang button { background: none; border: 0; padding: 4px 8px; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
+  .lang button[aria-pressed="true"] { color: #F2EDE6; text-decoration: none; }
+  [hidden] { display: none !important; }
   .contact {
     margin-top: 48px; padding: 20px; border-radius: 14px;
     background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
@@ -35,9 +49,12 @@
   <div class="wordmark">
     <span style="color:rgb(255,176,102)">D</span><span style="color:rgb(247,156,90)">I</span><span style="color:rgb(239,136,78)">C</span><span style="color:rgb(231,116,66)">T</span><span style="color:rgb(223,96,54)">A</span><span style="color:rgb(215,76,42)">M</span><span style="color:rgb(207,56,30)">E</span><span style="color:rgb(199,36,18)">N</span>
   </div>
-  <div class="updated">Integritetspolicy — senast uppdaterad november 2026</div>
-  <div class="lang"><a href="privacy-en.html">English</a></div>
-
+  <div class="updated" lang="fi" data-l="fi" hidden>Jos kieliversioiden välillä on eroja, englanninkielinen versio on voimassa.</div>
+  <div class="updated" lang="nb" data-l="nb" hidden>Ved forskjeller mellom språkversjonene gjelder den engelske.</div>
+  <div class="updated" lang="da" data-l="da" hidden>Ved forskelle mellem sprogversionerne gælder den engelske.</div>
+  <div class="updated"><span lang="sv" data-l="sv" hidden>Integritetspolicy — senast uppdaterad november 2026</span><span lang="fi" data-l="fi" hidden>Tietosuojakäytäntö — päivitetty viimeksi marraskuussa 2026</span><span lang="nb" data-l="nb" hidden>Personvernerklæring — sist oppdatert november 2026</span><span lang="da" data-l="da" hidden>Privatlivspolitik — sidst opdateret november 2026</span><span lang="en" data-l="en">Privacy Policy — last updated November 2026</span></div>
+  <nav class="lang" aria-label="Language" data-aria-sv="Språk" data-aria-fi="Kieli" data-aria-nb="Språk" data-aria-da="Sprog" data-aria-en="Language"><button type="button" data-lang="sv" lang="sv" aria-label="Svenska">Svenska</button><button type="button" data-lang="fi" lang="fi" aria-label="Suomi">Suomi</button><button type="button" data-lang="nb" lang="nb" aria-label="Norsk">Norsk</button><button type="button" data-lang="da" lang="da" aria-label="Dansk">Dansk</button><button type="button" data-lang="en" lang="en" aria-label="English">English</button></nav>
+  <div lang="sv" data-l="sv" hidden>
   <h1>Introduktion</h1>
   <p>Dictamen ("appen", "vi") är en app för röstinspelning och tal-till-text. Den här policyn förklarar vilken information appen hanterar, hur den används, och vilka val du har. Dictamen är byggd för att fungera huvudsakligen lokalt på din enhet — vi driver ingen egen server som samlar in eller lagrar dina inspelningar.</p>
 
@@ -71,6 +88,148 @@
     <strong>Kontakt</strong><br />
     Dictamen utvecklas av Daniel (Darosel.Apps). Har du frågor om den här policyn? Kontakta oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>
   </div>
+  </div>
+  <div lang="fi" data-l="fi" hidden>
+  <h1>Johdanto</h1>
+  <p>Dictamen (”sovellus”, ”me”) on äänen tallentamiseen ja puheen tekstiksi muuntamiseen tarkoitettu sovellus. Tässä käytännössä kerrotaan, mitä tietoja sovellus käsittelee, miten niitä käytetään ja mitä vaihtoehtoja sinulla on. Dictamen on rakennettu toimimaan pääasiassa laitteellasi — meillä ei ole palvelinta, joka keräisi tai säilyttäisi tallenteitasi.</p>
+
+  <h1>Mikrofonin käyttö</h1>
+  <p>Sovellus tarvitsee mikrofonin käyttöoikeuden äänen tallentamiseen. Ääni tallennetaan paikallisesti laitteellesi. Meillä ei ole pääsyä tallenteisiisi, emmekä lähetä niitä omille palvelimillemme. Ääni-tila tallentaa vain ääntä. Jos otat Ääni-tilassa käyttöön valinnaisen Tausta-painikkeen, tallennus jatkuu, kun poistut sovelluksesta, ja iOS näyttää mikrofonin ilmaisimen, kun mikrofoni on käytössä. Dictamen ei tallenna puheluita eikä muita sovelluksia.</p>
+
+  <h1>Puheentunnistus (puheesta tekstiksi)</h1>
+  <p>Kun käytät Teksti-tilaa, puheesi lähetetään käyttöjärjestelmän omaan puheentunnistuspalveluun (iOS:ssä Applen Speech-kehys), joka muuntaa sen tekstiksi. Käsittely tapahtuu Applen omassa infrastruktuurissa, ja siihen sovelletaan <a href="https://www.apple.com/legal/privacy/" target="_blank">Applen tietosuojakäytäntöä</a>, ei meidän. Dictamen tallentaa sen jälkeen vain valmiin tekstin ja/tai äänitiedoston paikallisesti laitteellesi. Ääni-tila ei käytä puheentunnistusta.</p>
+
+  <h1>Paikallinen tallennus</h1>
+  <p>Tallenteet, litteroitu teksti, kirjanmerkit ja asetukset tallennetaan paikallisesti laitteellesi sovellusten tavallisilla tallennustyökaluilla (AsyncStorage ja laitteen tiedostojärjestelmä). Mitään näistä tiedoista ei lähetetä meille eikä kolmansille osapuolille, lukuun ottamatta edellä kuvattua puheentunnistusta.</p>
+  <ul>
+    <li>Tilan säästämiseksi iPhonessasi ääni poistetaan automaattisesti 7 päivän kuluttua tallenteista, joilla ei ole värillistä kirjanmerkkiä (Teksti-tilassa teksti säilyy).</li>
+    <li>Tallenteet, jotka merkitset värillä, säilyvät pysyvästi, kunnes poistat ne itse.</li>
+    <li>Voit milloin tahansa poistaa yksittäisiä tallenteita tai poistaa koko sovelluksen, jolloin kaikki tiedot häviävät heti.</li>
+  </ul>
+
+  <h1>Ostot</h1>
+  <p>Mahdolliset sovelluksen sisäiset ostot (esimerkiksi täyden käytön avaaminen) käsittelee kokonaan Applen App Store, ja niihin sovelletaan Applen omia ehtoja ja tietosuojakäytäntöä. Emme koskaan saa maksukorttitietojasi.</p>
+
+  <h1>Tietojen jakaminen kolmansille osapuolille</h1>
+  <p>Emme myy, vuokraa tai jaa tietojasi kolmansille osapuolille markkinointitarkoituksiin. Ainoa ulkoinen käsittely on edellä kuvattu puheentunnistus, jonka tekevät käyttöjärjestelmän omat palvelut, emme me.</p>
+
+  <h1>Lapset</h1>
+  <p>Dictamenia ei ole suunnattu alle 13-vuotiaille lapsille, emmekä tietoisesti kerää tietoja lapsilta.</p>
+
+  <h1>Muutokset tähän käytäntöön</h1>
+  <p>Voimme päivittää tätä käytäntöä ajoittain. Olennaiset muutokset näkyvät uutena päivämääränä tämän sivun yläosassa.</p>
+
+  <div class="contact">
+    <strong>Yhteystiedot</strong><br />
+    Dictamenin on kehittänyt Daniel (Darosel.Apps). Onko sinulla kysyttävää tästä käytännöstä? Ota yhteyttä: <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>
+  </div>
+  </div>
+  <div lang="nb" data-l="nb" hidden>
+  <h1>Introduksjon</h1>
+  <p>Dictamen («appen», «vi») er en app for lydopptak og tale til tekst. Denne erklæringen forklarer hvilke opplysninger appen behandler, hvordan de brukes, og hvilke valg du har. Dictamen er bygget for å fungere hovedsakelig lokalt på enheten din — vi har ingen egen server som samler inn eller lagrer opptakene dine.</p>
+
+  <h1>Tilgang til mikrofonen</h1>
+  <p>Appen trenger tilgang til mikrofonen for å ta opp lyd. Lyden tas opp og lagres lokalt på enheten din. Vi har ikke tilgang til opptakene dine og sender dem ikke til noen egne servere. Tale-modus tar bare opp lyd. Hvis du slår på den valgfrie Bakgrunn-knappen i Tale-modus, fortsetter opptaket når du forlater appen, og iOS viser mikrofonindikatoren mens mikrofonen er i bruk. Dictamen tar ikke opp telefonsamtaler eller andre apper.</p>
+
+  <h1>Talegjenkjenning (tale til tekst)</h1>
+  <p>Når du bruker Tekst-modus, sendes talen din til operativsystemets innebygde talegjenkjenning (Apples Speech-rammeverk på iOS) for å bli gjort om til tekst. Behandlingen skjer i Apples egen infrastruktur og reguleres av <a href="https://www.apple.com/legal/privacy/" target="_blank">Apples personvernerklæring</a>, ikke av oss. Etterpå lagrer Dictamen bare den ferdige teksten og/eller lydfilen lokalt på enheten din. Tale-modus bruker ikke talegjenkjenning.</p>
+
+  <h1>Lokal lagring</h1>
+  <p>Opptak, transkribert tekst, bokmerker og innstillinger lagres lokalt på enheten din med vanlige verktøy for applagring (AsyncStorage og enhetens filsystem). Ingen av disse dataene sendes til oss eller til tredjeparter, bortsett fra det som er beskrevet over for talegjenkjenning.</p>
+  <ul>
+    <li>For å spare plass på iPhonen din slettes lyden i opptak uten fargebokmerke automatisk etter 7 dager (i Tekst-modus blir teksten værende).</li>
+    <li>Opptak du merker med en farge, beholdes til du sletter dem selv.</li>
+    <li>Du kan når som helst slette enkeltopptak, eller slette hele appen for å fjerne alle data umiddelbart.</li>
+  </ul>
+
+  <h1>Kjøp</h1>
+  <p>Eventuelle kjøp i appen (for eksempel å låse opp full tilgang) håndteres i sin helhet av Apples App Store og reguleres av Apples egne vilkår og personvernerklæring. Vi får aldri tilgang til betalingskortopplysningene dine.</p>
+
+  <h1>Deling av data med tredjeparter</h1>
+  <p>Vi selger, leier ut eller deler ikke dataene dine med tredjeparter til markedsføringsformål. Den eneste eksterne behandlingen er talegjenkjenningen beskrevet over, som utføres av operativsystemets egne tjenester, ikke av oss.</p>
+
+  <h1>Barn</h1>
+  <p>Dictamen er ikke rettet mot barn under 13 år, og vi samler ikke bevisst inn opplysninger fra barn.</p>
+
+  <h1>Endringer i denne erklæringen</h1>
+  <p>Vi kan oppdatere denne erklæringen fra tid til annen. Vesentlige endringer vises med en ny dato øverst på denne siden.</p>
+
+  <div class="contact">
+    <strong>Kontakt</strong><br />
+    Dictamen er utviklet av Daniel (Darosel.Apps). Har du spørsmål om denne erklæringen? Kontakt oss på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>
+  </div>
+  </div>
+  <div lang="da" data-l="da" hidden>
+  <h1>Introduktion</h1>
+  <p>Dictamen (»appen«, »vi«) er en app til lydoptagelse og tale til tekst. Denne politik forklarer, hvilke oplysninger appen behandler, hvordan de bruges, og hvilke valg du har. Dictamen er bygget til hovedsageligt at fungere lokalt på din enhed — vi har ingen server, der indsamler eller gemmer dine optagelser.</p>
+
+  <h1>Adgang til mikrofonen</h1>
+  <p>Appen skal have adgang til mikrofonen for at optage lyd. Lyden optages og gemmes lokalt på din enhed. Vi har ikke adgang til dine optagelser og sender dem ikke til egne servere. Stemme-tilstand optager kun lyd. Hvis du slår den valgfrie Baggrund-knap til i Stemme-tilstand, fortsætter optagelsen, når du forlader appen, og iOS viser sin mikrofonindikator, mens mikrofonen er i brug. Dictamen optager ikke telefonsamtaler eller andre apps.</p>
+
+  <h1>Talegenkendelse (tale til tekst)</h1>
+  <p>Når du bruger Tekst-tilstand, sendes din tale til styresystemets indbyggede talegenkendelse (Apples Speech-framework på iOS) for at blive omdannet til tekst. Behandlingen sker i Apples egen infrastruktur og er underlagt <a href="https://www.apple.com/legal/privacy/" target="_blank">Apples privatlivspolitik</a>, ikke vores. Bagefter gemmer Dictamen kun den færdige tekst og/eller lydfilen lokalt på din enhed. Stemme-tilstand bruger ikke talegenkendelse.</p>
+
+  <h1>Lokal lagring</h1>
+  <p>Optagelser, transskriberet tekst, bogmærker og indstillinger gemmes lokalt på din enhed med almindelige værktøjer til applagring (AsyncStorage og enhedens filsystem). Ingen af disse data sendes til os eller til tredjeparter, bortset fra det, der er beskrevet ovenfor om talegenkendelse.</p>
+  <ul>
+    <li>For at spare plads på din iPhone slettes lyden i optagelser uden farvebogmærke automatisk efter 7 dage (i Tekst-tilstand bevares teksten).</li>
+    <li>Optagelser, som du mærker med en farve, bevares, indtil du selv sletter dem.</li>
+    <li>Du kan når som helst slette enkelte optagelser eller slette hele appen for at fjerne alle data med det samme.</li>
+  </ul>
+
+  <h1>Køb</h1>
+  <p>Eventuelle køb i appen (f.eks. at låse op for fuld adgang) håndteres udelukkende af Apples App Store og er underlagt Apples egne vilkår og privatlivspolitik. Vi modtager aldrig dine betalingskortoplysninger.</p>
+
+  <h1>Deling af data med tredjeparter</h1>
+  <p>Vi sælger, udlejer eller deler ikke dine data med tredjeparter til markedsføringsformål. Den eneste eksterne behandling er den talegenkendelse, der er beskrevet ovenfor, og den udføres af styresystemets egne tjenester, ikke af os.</p>
+
+  <h1>Børn</h1>
+  <p>Dictamen er ikke rettet mod børn under 13 år, og vi indsamler ikke bevidst oplysninger fra børn.</p>
+
+  <h1>Ændringer af denne politik</h1>
+  <p>Vi kan opdatere denne politik fra tid til anden. Væsentlige ændringer fremgår af en ny dato øverst på denne side.</p>
+
+  <div class="contact">
+    <strong>Kontakt</strong><br />
+    Dictamen er udviklet af Daniel (Darosel.Apps). Har du spørgsmål til denne politik? Kontakt os på <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>
+  </div>
+  </div>
+  <div lang="en" data-l="en">
+  <h1>Introduction</h1>
+  <p>Dictamen ("the app", "we") is a voice recording and speech-to-text app. This policy explains what information the app handles, how it is used, and what choices you have. Dictamen is built to work mainly on your device — we do not operate any server that collects or stores your recordings.</p>
+
+  <h1>Microphone access</h1>
+  <p>The app needs access to the microphone to record audio. Audio is recorded and stored locally on your device. We have no access to your recordings and do not send them to any servers of our own. Voice mode records audio only. If you turn on the optional Background button in Voice mode, the recording continues when you leave the app, and iOS shows its microphone indicator while the microphone is in use. Dictamen does not record phone calls or other apps.</p>
+
+  <h1>Speech recognition (speech-to-text)</h1>
+  <p>When you use Text mode, your speech is sent to the operating system's built-in speech recognition service (Apple's Speech framework on iOS) to be converted into text. This processing takes place on Apple's own infrastructure and is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>, not by us. Dictamen only stores the resulting text and/or the audio file locally on your device afterwards. Voice mode does not use speech recognition.</p>
+
+  <h1>Local storage</h1>
+  <p>Recordings, transcribed text, bookmarks and settings are stored locally on your device using standard app storage tools (AsyncStorage and the device file system). None of this data is sent to us or to any third party, except as described above for speech recognition.</p>
+  <ul>
+    <li>To save space on your iPhone, the audio of recordings without a color bookmark is automatically deleted after 7 days (in Text mode, the text stays).</li>
+    <li>Recordings you bookmark with a color are kept permanently until you delete them yourself.</li>
+    <li>You can delete individual recordings at any time, or delete the app to remove all data immediately.</li>
+  </ul>
+
+  <h1>Purchases</h1>
+  <p>Any in-app purchases (for example, unlocking full access) are handled entirely by the Apple App Store and are governed by Apple's own terms and privacy policy. We never receive your payment card details.</p>
+
+  <h1>Sharing data with third parties</h1>
+  <p>We do not sell, rent or share your data with third parties for marketing purposes. The only external processing that takes place is the speech recognition described above, which is performed by the operating system's own services, not by us.</p>
+
+  <h1>Children</h1>
+  <p>Dictamen is not directed at children under 13, and we do not knowingly collect information from children.</p>
+
+  <h1>Changes to this policy</h1>
+  <p>We may update this policy from time to time. Material changes will be reflected by a new date at the top of this page.</p>
+
+  <div class="contact">
+    <strong>Contact</strong><br />
+    Dictamen is developed by Daniel (Darosel.Apps). Questions about this policy? Contact us at <a href="mailto:darosel.apps@gmail.com">darosel.apps@gmail.com</a>
+  </div>
+  </div>
 </div>
+<script src="assets/lang.js"></script>
 </body>
 </html>
